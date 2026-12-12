@@ -59,6 +59,7 @@ footer{color:var(--muted);font-size:.82rem;text-align:center;padding:8px 0 24px}
   <div class="grid">
     <div><label for="eff">القوة (N)</label><input id="eff" value="50"></div>
     <div><label for="ed">مسافة القوة (m)</label><input id="ed" value="4"></div>
+    <div><label for="load3">الحمل (N)</label><input id="load3" value="180"></div>
     <div><label for="ld">مسافة الحمل (m)</label><input id="ld" value="1"></div>
   </div>
   <p style="margin-top:12px"><button onclick="runWork()">احسب</button></p>
@@ -95,7 +96,7 @@ function runEff(){
 }
 function runWork(){
   try{
-    var w=SimpleMachines.work(num('eff'),num('ed'),num('load'),num('ld'));
+    var w=SimpleMachines.work(num('eff'),num('ed'),num('load3'),num('ld'));
     document.getElementById('wout').innerHTML='<table>'+
       row('الشغل الداخل (J)',f(w.input))+
       row('الشغل الخارج (J)',f(w.output))+
